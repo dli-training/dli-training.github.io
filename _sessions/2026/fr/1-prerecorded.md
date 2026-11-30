@@ -8,15 +8,14 @@ ref: 1-prerecorded
 presenter: []
 category: presentation
 archive: 2026
-room: "https://drive.google.com/drive/folders/1MB65yOMtvbq8nT91grbA7dSdUrzEGaGI?usp=sharing"
 session_link:
-slides: https://docs.google.com/presentation/d/1dQc4jdWzXID3GxEMSDEMxIx3Dl8qDVoX/edit?usp=sharing&ouid=103949637172880028369&rtpof=true&sd=true
+slides: ["https://docs.google.com/presentation/d/1dQc4jdWzXID3GxEMSDEMxIx3Dl8qDVoX/edit?usp=sharing&ouid=103949637172880028369&rtpof=true&sd=true","https://drive.google.com/drive/folders/1MB65yOMtvbq8nT91grbA7dSdUrzEGaGI?usp=sharing"]
 youtube_link:
 ---
 
-Two pre-recorded talks, followed by a live question and answer session.<!--more-->
+Deux séances préenregistrées, suivies d’une période de questions et réponses en direct.<!--more-->
 
-- **Teaching Critical Data Literacy Through an “Adopt a Dataset” Activity**  
-  Sonia Dhaliwal (Brock University)
-- **Raiders of the Last R-k: Putting R into a PCCF+ Guide**  
-  Alexandra Cooper (Queen’s University), Jeremy Buhler (University of British Columbia), Alparslan Ozturk (Carleton University)
+- **Enseigner la littératie critique en matière de données au moyen d’une activité « Adopter un ensemble de données »**  
+  Sonia Dhaliwal (Université Brock)
+- **Les aventuriers du dernier R-k : intégrer R dans un guide du FCCP+**  
+  Alexandra Cooper (Université Queen’s), Jeremy Buhler (University of British Columbia), Alparslan Ozturk (Université Carleton)
