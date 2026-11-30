@@ -9,6 +9,6 @@ presenter: [Alex Guindon (Concordia University)]
 category: presentation
 archive: 2026
 session_link:
-slides:
+slides: https://drive.google.com/file/d/10MJc7fyn5-A_r1RkUXrXMSHgJAYsMplc/view?usp=sharing
 youtube_link:
 ---
