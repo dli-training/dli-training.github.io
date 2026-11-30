@@ -9,6 +9,6 @@ presenter: [Statistics Canada]
 category: presentation
 archive: 2026
 session_link:
-slides:
+slides: https://docs.google.com/presentation/d/1TSYTTx7A5OTRs_yqHCyzq4s6msq_ctF_/edit?usp=sharing&ouid=103949637172880028369&rtpof=true&sd=true
 youtube_link:
 ---
