@@ -8,9 +8,9 @@ ref: 1-prerecorded
 presenter: []
 category: presentation
 archive: 2026
-session_link: https://docs.google.com/presentation/d/1dQc4jdWzXID3GxEMSDEMxIx3Dl8qDVoX/edit?usp=sharing&ouid=103949637172880028369&rtpof=true&sd=true | https://drive.google.com/drive/folders/1MB65yOMtvbq8nT91grbA7dSdUrzEGaGI?usp=sharing
+session_link:
 slides:
-youtube_link:
+youtube_link: https://docs.google.com/presentation/d/1dQc4jdWzXID3GxEMSDEMxIx3Dl8qDVoX/edit?usp=sharing&ouid=103949637172880028369&rtpof=true&sd=true | https://drive.google.com/drive/folders/1MB65yOMtvbq8nT91grbA7dSdUrzEGaGI?usp=sharing
 ---
 
 Deux séances préenregistrées, suivies d’une période de questions et réponses en direct.<!--more-->
