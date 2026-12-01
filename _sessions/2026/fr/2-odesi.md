@@ -9,6 +9,6 @@ presenter: [Zeynep Cevik (University of Toronto), Guinsly Mondesir (University o
 category: presentation
 archive: 2026
 session_link:
-slides: https://docs.google.com/presentation/d/1DDKg7MuDcksdpw2EhQgI0amBE1OJuswg/edit?usp=sharing&ouid=103949637172880028369&rtpof=true&sd=true
+slides: https://drive.google.com/file/d/1uVpXEMYezg8CTPPnGeoaUTCRJoPRU5xF/view?usp=sharing
 youtube_link:
 ---
