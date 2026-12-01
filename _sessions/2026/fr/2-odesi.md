@@ -5,7 +5,7 @@ hour: 13:30-14:00 EST
 weight: 2
 lang: fr
 ref: 2-odesi
-presenter: [Zeynep Cevik (University of Toronto), Guinsly Mondesir (University of Toronto)]
+presenter: [Zeynep Cevik (University of Toronto), Guinsly Mondesir (University of Toronto), Brooke Johnston (Queen’s University)]
 category: presentation
 archive: 2026
 session_link:
