@@ -343,7 +343,6 @@ Edit `email:` in `_config.yml`, which feeds the "Email us!" link.
 > This does not affect GitHub Pages.
 
 
-
 ## Previewing on your own computer
 
 Needed only for larger changes. Requires [Ruby](https://www.ruby-lang.org/) and Git.
@@ -406,7 +405,7 @@ A YAML error in `_config.yml` or `_data/` stops the build. Open the commit on Gi
 ```
 ├── _config.yml          Site title, email, current_year
 ├── _data/
-│   ├── sessions.csv     The programme — one row per session
+│   ├── sessions.csv     The program — one row per session
 │   ├── menus.yml        Navigation, footer, and session page labels
 │   └── contact.yml      Home page date box and registration button
 ├── _scripts/
